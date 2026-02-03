@@ -1,0 +1,68 @@
+body {
+    font-family: 'Minecraft', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #8B4513; /* Dirt block color */
+    color: #FFF;
+}
+
+header {
+    background-color: #228B22; /* Grass block color */
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #FFF;
+    text-decoration: none;
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+#home img {
+    max-width: 100%;
+    height: auto;
+}
+
+.member-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.member {
+    background-color: #696969;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #FF4500;
+    color: #FFF;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 10px;
+}
